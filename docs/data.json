@@ -1,6 +1,6 @@
 {
  "as_of": "18 Dec 2026",
- "generated": "18 Dec 2026 16:30 UTC",
+ "generated": "21 Dec 2026 19:57 UTC",
  "short": [
   {
    "symbol": "DRREDDY",
@@ -21,9 +21,9 @@
    "history": {
     "signals": 290,
     "hit_rate": 0.4379310344827586,
-    "avg_return": -0.0022345562190570893,
-    "base_hit_rate": 0.5899497487437186,
-    "base_avg_return": 0.02290783970319966
+    "avg_return": -0.0022345498446360032,
+    "base_hit_rate": 0.5905432595573441,
+    "base_avg_return": 0.02293558617096717
    }
   },
   {
@@ -43,11 +43,11 @@
     "RSI 54 (healthy)"
    ],
    "history": {
-    "signals": 434,
-    "hit_rate": 0.6105990783410138,
-    "avg_return": 0.014643717539724294,
-    "base_hit_rate": 0.6170854271356784,
-    "base_avg_return": 0.026488974603129205
+    "signals": 433,
+    "hit_rate": 0.6096997690531177,
+    "avg_return": 0.014548396243894188,
+    "base_hit_rate": 0.6167002012072434,
+    "base_avg_return": 0.026459368958980874
    }
   },
   {
@@ -70,8 +70,8 @@
     "signals": 401,
     "hit_rate": 0.57356608478803,
     "avg_return": 0.038455831693099025,
-    "base_hit_rate": 0.6351758793969849,
-    "base_avg_return": 0.05381044293896508
+    "base_hit_rate": 0.6348088531187123,
+    "base_avg_return": 0.05373832601250745
    }
   },
   {
@@ -93,9 +93,9 @@
    "history": {
     "signals": 343,
     "hit_rate": 0.49271137026239065,
-    "avg_return": 0.0036888620333937194,
-    "base_hit_rate": 0.6080402010050251,
-    "base_avg_return": 0.03401771754805838
+    "avg_return": 0.0036888690281459088,
+    "base_hit_rate": 0.607645875251509,
+    "base_avg_return": 0.0339841687726351
    }
   },
   {
@@ -115,11 +115,11 @@
     "RSI 52 (healthy)"
    ],
    "history": {
-    "signals": 412,
-    "hit_rate": 0.5097087378640777,
-    "avg_return": 0.001694276155034579,
-    "base_hit_rate": 0.5839195979899497,
-    "base_avg_return": 0.02242270931354256
+    "signals": 411,
+    "hit_rate": 0.5085158150851582,
+    "avg_return": 0.0011071086662110853,
+    "base_hit_rate": 0.5835010060362174,
+    "base_avg_return": 0.02220078059392118
    }
   },
   {
@@ -141,9 +141,9 @@
    "history": {
     "signals": 467,
     "hit_rate": 0.5867237687366167,
-    "avg_return": 0.02654665072783765,
-    "base_hit_rate": 0.6251256281407035,
-    "base_avg_return": 0.03294068869245152
+    "avg_return": 0.02654664977975697,
+    "base_hit_rate": 0.6247484909456741,
+    "base_avg_return": 0.0328192796401206
    }
   },
   {
@@ -165,9 +165,9 @@
    "history": {
     "signals": 383,
     "hit_rate": 0.5691906005221932,
-    "avg_return": 0.007889769058304966,
-    "base_hit_rate": 0.6170854271356784,
-    "base_avg_return": 0.026338703771043456
+    "avg_return": 0.007889777120643449,
+    "base_hit_rate": 0.6167002012072434,
+    "base_avg_return": 0.026202723037140226
    }
   },
   {
@@ -189,9 +189,9 @@
    "history": {
     "signals": 252,
     "hit_rate": 0.39285714285714285,
-    "avg_return": 0.0027653197252016613,
-    "base_hit_rate": 0.5115577889447236,
-    "base_avg_return": 0.013703174368362124
+    "avg_return": 0.0027653196989433446,
+    "base_hit_rate": 0.5110663983903421,
+    "base_avg_return": 0.013677499450165385
    }
   },
   {
@@ -211,11 +211,11 @@
     "RSI 49"
    ],
    "history": {
-    "signals": 318,
-    "hit_rate": 0.7547169811320755,
-    "avg_return": 0.14656004783614693,
-    "base_hit_rate": 0.6020100502512563,
-    "base_avg_return": 0.050739780097036086
+    "signals": 317,
+    "hit_rate": 0.7539432176656151,
+    "avg_return": 0.14700640524559774,
+    "base_hit_rate": 0.6016096579476862,
+    "base_avg_return": 0.050785729536025795
    }
   },
   {
@@ -235,11 +235,11 @@
     "RSI 53 (healthy)"
    ],
    "history": {
-    "signals": 264,
-    "hit_rate": 0.48863636363636365,
-    "avg_return": -0.0070974980186014605,
-    "base_hit_rate": 0.563819095477387,
-    "base_avg_return": 0.022694504405714425
+    "signals": 263,
+    "hit_rate": 0.49049429657794674,
+    "avg_return": -0.006729409631714103,
+    "base_hit_rate": 0.5643863179074446,
+    "base_avg_return": 0.02282186804842437
    }
   },
   {
@@ -259,11 +259,11 @@
     "RSI 53 (healthy)"
    ],
    "history": {
-    "signals": 513,
-    "hit_rate": 0.50682261208577,
-    "avg_return": 0.005292402858844639,
-    "base_hit_rate": 0.6472361809045226,
-    "base_avg_return": 0.030431922872913585
+    "signals": 512,
+    "hit_rate": 0.505859375,
+    "avg_return": 0.00507210316721428,
+    "base_hit_rate": 0.6468812877263581,
+    "base_avg_return": 0.030343742090779217
    }
   },
   {
@@ -286,32 +286,8 @@
     "signals": 497,
     "hit_rate": 0.7766599597585513,
     "avg_return": 0.1127396935063709,
-    "base_hit_rate": 0.699497487437186,
-    "base_avg_return": 0.08782430337325063
-   }
-  },
-  {
-   "symbol": "GRASIM",
-   "price": 3136.8,
-   "atr": 72.56,
-   "sma50": 3047.76,
-   "sma200": 3025.03,
-   "score": 77,
-   "signal": "BUY",
-   "stop_loss": 2919.13,
-   "target": 3499.58,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move -1.6%",
-    "RSI 53 (healthy)"
-   ],
-   "history": {
-    "signals": 505,
-    "hit_rate": 0.691089108910891,
-    "avg_return": 0.02479924963844455,
-    "base_hit_rate": 0.6623115577889447,
-    "base_avg_return": 0.02778327574074202
+    "base_hit_rate": 0.7002012072434608,
+    "base_avg_return": 0.08799583122999577
    }
   },
   {
@@ -333,9 +309,9 @@
    "history": {
     "signals": 237,
     "hit_rate": 0.45569620253164556,
-    "avg_return": -0.0157946313005826,
-    "base_hit_rate": 0.5165829145728643,
-    "base_avg_return": -0.000898310951121792
+    "avg_return": -0.01579463648483364,
+    "base_hit_rate": 0.5160965794768612,
+    "base_avg_return": -0.0009958228026457061
    }
   },
   {
@@ -355,11 +331,11 @@
     "RSI 57 (healthy)"
    ],
    "history": {
-    "signals": 378,
-    "hit_rate": 0.58994708994709,
-    "avg_return": 0.07709241237683569,
-    "base_hit_rate": 0.5939698492462312,
-    "base_avg_return": 0.06778086623040518
+    "signals": 377,
+    "hit_rate": 0.5915119363395226,
+    "avg_return": 0.07732062158684239,
+    "base_hit_rate": 0.5945674044265593,
+    "base_avg_return": 0.06785805193356835
    }
   },
   {
@@ -379,11 +355,11 @@
     "RSI 60 (healthy)"
    ],
    "history": {
-    "signals": 240,
-    "hit_rate": 0.4791666666666667,
-    "avg_return": 0.017365355039360906,
-    "base_hit_rate": 0.4321608040201005,
-    "base_avg_return": 0.0043467879599778
+    "signals": 239,
+    "hit_rate": 0.4769874476987448,
+    "avg_return": 0.017384163198270786,
+    "base_hit_rate": 0.43158953722334004,
+    "base_avg_return": 0.004338212672970753
    }
   },
   {
@@ -405,9 +381,9 @@
    "history": {
     "signals": 429,
     "hit_rate": 0.6317016317016317,
-    "avg_return": 0.04458651438691353,
-    "base_hit_rate": 0.6673366834170854,
-    "base_avg_return": 0.04822131910724294
+    "avg_return": 0.04458651383257658,
+    "base_hit_rate": 0.6670020120724346,
+    "base_avg_return": 0.0482410024579859
    }
   },
   {
@@ -429,9 +405,9 @@
    "history": {
     "signals": 222,
     "hit_rate": 0.3063063063063063,
-    "avg_return": -0.03628386874451763,
-    "base_hit_rate": 0.48040201005025124,
-    "base_avg_return": 0.007603712685621041
+    "avg_return": -0.03628386681209481,
+    "base_hit_rate": 0.4798792756539235,
+    "base_avg_return": 0.00751464486958651
    }
   },
   {
@@ -453,9 +429,9 @@
    "history": {
     "signals": 416,
     "hit_rate": 0.5769230769230769,
-    "avg_return": 0.019312681573674582,
-    "base_hit_rate": 0.614070351758794,
-    "base_avg_return": 0.029158965312318246
+    "avg_return": 0.019312682620804374,
+    "base_hit_rate": 0.613682092555332,
+    "base_avg_return": 0.029030092765375725
    }
   },
   {
@@ -477,9 +453,33 @@
    "history": {
     "signals": 324,
     "hit_rate": 0.49074074074074076,
-    "avg_return": 0.002699322592803862,
-    "base_hit_rate": 0.5919597989949749,
-    "base_avg_return": 0.021675683889257807
+    "avg_return": 0.0026993257112923486,
+    "base_hit_rate": 0.5925553319919518,
+    "base_avg_return": 0.021708537487369242
+   }
+  },
+  {
+   "symbol": "GRASIM",
+   "price": 3136.8,
+   "atr": 72.56,
+   "sma50": 3047.76,
+   "sma200": 3025.03,
+   "score": 72,
+   "signal": "BUY",
+   "stop_loss": 2919.13,
+   "target": 3499.58,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move -1.6%",
+    "RSI 53 (healthy)"
+   ],
+   "history": {
+    "signals": 504,
+    "hit_rate": 0.6904761904761905,
+    "avg_return": 0.024714594009190353,
+    "base_hit_rate": 0.6619718309859155,
+    "base_avg_return": 0.02774335379804401
    }
   },
   {
@@ -501,9 +501,9 @@
    "history": {
     "signals": 337,
     "hit_rate": 0.5192878338278932,
-    "avg_return": -0.005988421617326009,
-    "base_hit_rate": 0.5577889447236181,
-    "base_avg_return": 0.007390317381951916
+    "avg_return": -0.005988419156881485,
+    "base_hit_rate": 0.5573440643863179,
+    "base_avg_return": 0.0072650730962192
    }
   },
   {
@@ -523,11 +523,11 @@
     "RSI 78"
    ],
    "history": {
-    "signals": 329,
-    "hit_rate": 0.4316109422492401,
-    "avg_return": 0.014595606439624416,
-    "base_hit_rate": 0.535678391959799,
-    "base_avg_return": 0.015489596664164823
+    "signals": 328,
+    "hit_rate": 0.4329268292682927,
+    "avg_return": 0.014702132450081253,
+    "base_hit_rate": 0.5362173038229376,
+    "base_avg_return": 0.015525648269683808
    }
   },
   {
@@ -549,9 +549,9 @@
    "history": {
     "signals": 381,
     "hit_rate": 0.5354330708661418,
-    "avg_return": -0.008835147795408569,
-    "base_hit_rate": 0.5919597989949749,
-    "base_avg_return": 0.019253231954659333
+    "avg_return": -0.008835151139192445,
+    "base_hit_rate": 0.5915492957746479,
+    "base_avg_return": 0.019253463127781874
    }
   },
   {
@@ -573,9 +573,9 @@
    "history": {
     "signals": 363,
     "hit_rate": 0.5206611570247934,
-    "avg_return": 0.008176325926356635,
-    "base_hit_rate": 0.5688442211055277,
-    "base_avg_return": 0.020315311899416065
+    "avg_return": 0.008176326996273835,
+    "base_hit_rate": 0.56841046277666,
+    "base_avg_return": 0.020305732189557626
    }
   },
   {
@@ -595,11 +595,11 @@
     "RSI 70"
    ],
    "history": {
-    "signals": 508,
-    "hit_rate": 0.6279527559055118,
-    "avg_return": 0.030300784067403854,
-    "base_hit_rate": 0.6623115577889447,
-    "base_avg_return": 0.03474141710113399
+    "signals": 507,
+    "hit_rate": 0.6272189349112426,
+    "avg_return": 0.030111354220736693,
+    "base_hit_rate": 0.6619718309859155,
+    "base_avg_return": 0.03464926426686767
    }
   },
   {
@@ -619,11 +619,35 @@
     "RSI 66"
    ],
    "history": {
-    "signals": 471,
-    "hit_rate": 0.6050955414012739,
-    "avg_return": 0.026103825816147234,
-    "base_hit_rate": 0.6673366834170854,
-    "base_avg_return": 0.0398955939411392
+    "signals": 470,
+    "hit_rate": 0.6063829787234043,
+    "avg_return": 0.02626655404128404,
+    "base_hit_rate": 0.6680080482897385,
+    "base_avg_return": 0.039986412671188964
+   }
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "price": 2177.6,
+   "atr": 45.6,
+   "sma50": 2004.95,
+   "sma200": 2071.82,
+   "score": 65,
+   "signal": "WATCH",
+   "stop_loss": 2040.79,
+   "target": 2405.62,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +12.0%",
+    "RSI 60 (healthy)"
+   ],
+   "history": {
+    "signals": 189,
+    "hit_rate": 0.291005291005291,
+    "avg_return": -0.032233127175308365,
+    "base_hit_rate": 0.4426559356136821,
+    "base_avg_return": -0.003791825363078688
    }
   },
   {
@@ -645,9 +669,9 @@
    "history": {
     "signals": 418,
     "hit_rate": 0.777511961722488,
-    "avg_return": 0.06518118699485805,
-    "base_hit_rate": 0.5879396984924623,
-    "base_avg_return": 0.03109081831281954
+    "avg_return": 0.0651811844756061,
+    "base_hit_rate": 0.5875251509054326,
+    "base_avg_return": 0.031056714459188266
    }
   },
   {
@@ -667,11 +691,11 @@
     "RSI 72"
    ],
    "history": {
-    "signals": 481,
-    "hit_rate": 0.5550935550935551,
-    "avg_return": 0.01199264533928573,
-    "base_hit_rate": 0.6492462311557788,
-    "base_avg_return": 0.032023742609977
+    "signals": 480,
+    "hit_rate": 0.5541666666666667,
+    "avg_return": 0.011870467487518766,
+    "base_hit_rate": 0.6488933601609658,
+    "base_avg_return": 0.03198489332338405
    }
   },
   {
@@ -691,11 +715,11 @@
     "RSI 53 (healthy)"
    ],
    "history": {
-    "signals": 300,
-    "hit_rate": 0.3466666666666667,
-    "avg_return": -0.02243738535968189,
-    "base_hit_rate": 0.5276381909547738,
-    "base_avg_return": 0.007322566440188033
+    "signals": 299,
+    "hit_rate": 0.34782608695652173,
+    "avg_return": -0.022354160509066804,
+    "base_hit_rate": 0.528169014084507,
+    "base_avg_return": 0.0073775411118172565
    }
   },
   {
@@ -715,11 +739,11 @@
     "RSI 46"
    ],
    "history": {
-    "signals": 392,
-    "hit_rate": 0.6505102040816326,
-    "avg_return": 0.023534413086213783,
-    "base_hit_rate": 0.6341708542713568,
-    "base_avg_return": 0.027902109765954624
+    "signals": 391,
+    "hit_rate": 0.6521739130434783,
+    "avg_return": 0.023732289555527832,
+    "base_hit_rate": 0.6348088531187123,
+    "base_avg_return": 0.02798434197657153
    }
   },
   {
@@ -740,11 +764,11 @@
     "Stretched far above 50-day average (risk of pullback)"
    ],
    "history": {
-    "signals": 333,
-    "hit_rate": 0.5705705705705706,
-    "avg_return": 0.02929308795102048,
-    "base_hit_rate": 0.6030150753768844,
-    "base_avg_return": 0.031241484613862548
+    "signals": 332,
+    "hit_rate": 0.5692771084337349,
+    "avg_return": 0.02930042969286488,
+    "base_hit_rate": 0.60261569416499,
+    "base_avg_return": 0.031245897288195847
    }
   },
   {
@@ -766,9 +790,9 @@
    "history": {
     "signals": 198,
     "hit_rate": 0.2727272727272727,
-    "avg_return": -0.0473361870984174,
-    "base_hit_rate": 0.5055276381909548,
-    "base_avg_return": -0.0024850647077600246
+    "avg_return": -0.047336186109963554,
+    "base_hit_rate": 0.506036217303823,
+    "base_avg_return": -0.002452181763315329
    }
   },
   {
@@ -788,11 +812,11 @@
     "RSI 53 (healthy)"
    ],
    "history": {
-    "signals": 478,
-    "hit_rate": 0.694560669456067,
-    "avg_return": 0.04918021532993451,
-    "base_hit_rate": 0.6492462311557788,
-    "base_avg_return": 0.037184534957162764
+    "signals": 477,
+    "hit_rate": 0.6939203354297694,
+    "avg_return": 0.04920612609868182,
+    "base_hit_rate": 0.6488933601609658,
+    "base_avg_return": 0.03718489870124691
    }
   },
   {
@@ -814,9 +838,9 @@
    "history": {
     "signals": 261,
     "hit_rate": 0.5019157088122606,
-    "avg_return": -0.022277473772444965,
-    "base_hit_rate": 0.5437185929648242,
-    "base_avg_return": 0.007739011864624067
+    "avg_return": -0.022277468391422167,
+    "base_hit_rate": 0.5442655935613682,
+    "base_avg_return": 0.007757644618167055
    }
   },
   {
@@ -836,11 +860,11 @@
     "RSI 43"
    ],
    "history": {
-    "signals": 533,
-    "hit_rate": 0.7617260787992496,
-    "avg_return": 0.05286756750976927,
-    "base_hit_rate": 0.7125628140703517,
-    "base_avg_return": 0.04329475559725958
+    "signals": 532,
+    "hit_rate": 0.7612781954887218,
+    "avg_return": 0.052873326045251454,
+    "base_hit_rate": 0.7122736418511066,
+    "base_avg_return": 0.04328820730016702
    }
   },
   {
@@ -862,9 +886,9 @@
    "history": {
     "signals": 413,
     "hit_rate": 0.6416464891041163,
-    "avg_return": 0.03024932761140067,
-    "base_hit_rate": 0.6492462311557788,
-    "base_avg_return": 0.03963682823599647
+    "avg_return": 0.030249327575125502,
+    "base_hit_rate": 0.6488933601609658,
+    "base_avg_return": 0.039528527551648984
    }
   },
   {
@@ -884,11 +908,11 @@
     "RSI 56 (healthy)"
    ],
    "history": {
-    "signals": 406,
-    "hit_rate": 0.4458128078817734,
-    "avg_return": -0.0067320191389973645,
-    "base_hit_rate": 0.5748743718592965,
-    "base_avg_return": 0.014826800076765621
+    "signals": 405,
+    "hit_rate": 0.4444444444444444,
+    "avg_return": -0.006825600929486374,
+    "base_hit_rate": 0.5744466800804829,
+    "base_avg_return": 0.014810358861783987
    }
   },
   {
@@ -909,11 +933,11 @@
     "Stretched far above 50-day average (risk of pullback)"
    ],
    "history": {
-    "signals": 457,
-    "hit_rate": 0.6039387308533917,
-    "avg_return": 0.0415213544064718,
-    "base_hit_rate": 0.6211055276381909,
-    "base_avg_return": 0.04121549810121197
+    "signals": 456,
+    "hit_rate": 0.6030701754385965,
+    "avg_return": 0.041524899741598516,
+    "base_hit_rate": 0.6207243460764588,
+    "base_avg_return": 0.04121681724502052
    }
   },
   {
@@ -935,9 +959,9 @@
    "history": {
     "signals": 244,
     "hit_rate": 0.4057377049180328,
-    "avg_return": -0.044173912129042064,
-    "base_hit_rate": 0.5035175879396985,
-    "base_avg_return": -0.0006261664305641392
+    "avg_return": -0.04417391781176347,
+    "base_hit_rate": 0.5030181086519114,
+    "base_avg_return": -0.0007561930552145997
    }
   },
   {
@@ -959,9 +983,9 @@
    "history": {
     "signals": 423,
     "hit_rate": 0.5697399527186762,
-    "avg_return": 0.02639299783661282,
-    "base_hit_rate": 0.6381909547738693,
-    "base_avg_return": 0.04444782629364089
+    "avg_return": 0.0263929987565716,
+    "base_hit_rate": 0.6378269617706237,
+    "base_avg_return": 0.04439894642257448
    }
   },
   {
@@ -983,9 +1007,9 @@
    "history": {
     "signals": 473,
     "hit_rate": 0.7526427061310782,
-    "avg_return": 0.06490920083654951,
-    "base_hit_rate": 0.6944723618090453,
-    "base_avg_return": 0.05512723867149177
+    "avg_return": 0.0649092057120388,
+    "base_hit_rate": 0.6941649899396378,
+    "base_avg_return": 0.05517359725596115
    }
   },
   {
@@ -1007,9 +1031,9 @@
    "history": {
     "signals": 252,
     "hit_rate": 0.3412698412698413,
-    "avg_return": -0.013489209324275686,
-    "base_hit_rate": 0.46934673366834173,
-    "base_avg_return": 0.007983491623393346
+    "avg_return": -0.013489209593101403,
+    "base_hit_rate": 0.4688128772635815,
+    "base_avg_return": 0.007901812114404699
    }
   },
   {
@@ -1031,9 +1055,9 @@
    "history": {
     "signals": 466,
     "hit_rate": 0.5965665236051502,
-    "avg_return": 0.04711141809146132,
-    "base_hit_rate": 0.6562814070351759,
-    "base_avg_return": 0.06796003649209832
+    "avg_return": 0.04711141997409778,
+    "base_hit_rate": 0.6559356136820925,
+    "base_avg_return": 0.06791170309697347
    }
   },
   {
@@ -1053,11 +1077,11 @@
     "RSI 48"
    ],
    "history": {
-    "signals": 447,
-    "hit_rate": 0.6085011185682326,
-    "avg_return": 0.04803275195934642,
-    "base_hit_rate": 0.614070351758794,
-    "base_avg_return": 0.04040569746071672
+    "signals": 446,
+    "hit_rate": 0.6076233183856502,
+    "avg_return": 0.047988333225988826,
+    "base_hit_rate": 0.613682092555332,
+    "base_avg_return": 0.04037809572190952
    }
   },
   {
@@ -1077,11 +1101,11 @@
     "RSI 42"
    ],
    "history": {
-    "signals": 438,
-    "hit_rate": 0.6872146118721462,
-    "avg_return": 0.051035358105108446,
-    "base_hit_rate": 0.6130653266331658,
-    "base_avg_return": 0.03707789961422251
+    "signals": 437,
+    "hit_rate": 0.6864988558352403,
+    "avg_return": 0.05088358262874361,
+    "base_hit_rate": 0.6126760563380281,
+    "base_avg_return": 0.03699713012419844
    }
   },
   {
@@ -1104,8 +1128,8 @@
     "signals": 440,
     "hit_rate": 0.65,
     "avg_return": 0.02403016881598994,
-    "base_hit_rate": 0.6221105527638191,
-    "base_avg_return": 0.029064839250131473
+    "base_hit_rate": 0.6217303822937625,
+    "base_avg_return": 0.02901081135394356
    }
   },
   {
@@ -1125,11 +1149,11 @@
     "RSI 23"
    ],
    "history": {
-    "signals": 279,
-    "hit_rate": 0.4157706093189964,
-    "avg_return": -0.0331160761582306,
-    "base_hit_rate": 0.4793969849246231,
-    "base_avg_return": 0.006361963338292655
+    "signals": 278,
+    "hit_rate": 0.4136690647482014,
+    "avg_return": -0.03405545675203027,
+    "base_hit_rate": 0.4788732394366197,
+    "base_avg_return": 0.0061389546463861385
    }
   },
   {
@@ -1151,9 +1175,9 @@
    "history": {
     "signals": 76,
     "hit_rate": 0.17105263157894737,
-    "avg_return": -0.04320746764093636,
+    "avg_return": -0.043207465573471604,
     "base_hit_rate": 0.32358003442340794,
-    "base_avg_return": -0.02387400239065464
+    "base_avg_return": -0.02387400199497089
    }
   }
  ],
@@ -1192,7 +1216,7 @@
     "Revenue growth +21%",
     "Debt-to-equity 62%",
     "P/E 11",
-    "5-year price growth 17% a year",
+    "5-year price growth 16% a year",
     "-2% from 52-week high"
    ],
    "missing": []
@@ -1229,8 +1253,8 @@
     "Earnings growth +20%",
     "Revenue growth +26%",
     "Debt-to-equity 0%",
-    "P/E 48",
-    "5-year price growth 47% a year",
+    "P/E 49",
+    "5-year price growth 46% a year",
     "-10% from 52-week high"
    ],
    "missing": []
@@ -1248,7 +1272,7 @@
     "Earnings growth +15%",
     "Revenue growth +11%",
     "Debt-to-equity 10%",
-    "P/E 18",
+    "P/E 17",
     "5-year price growth -4% a year",
     "-20% from 52-week high"
    ],
@@ -1287,7 +1311,7 @@
     "Earnings growth +15%",
     "Revenue growth +20%",
     "Debt-to-equity 2%",
-    "P/E 39",
+    "P/E 38",
     "5-year price growth 30% a year",
     "-1% from 52-week high"
    ],
@@ -1382,7 +1406,7 @@
     "Earnings growth +23%",
     "Revenue growth +22%",
     "Debt-to-equity 29%",
-    "P/E 90",
+    "P/E 91",
     "5-year price growth 26% a year",
     "-25% from 52-week high"
    ],
@@ -1401,8 +1425,8 @@
     "Earnings growth +27%",
     "Revenue growth +38%",
     "Bank/finance firm: debt ratio not scored",
-    "P/E 15",
-    "5-year price growth 32% a year",
+    "P/E 14",
+    "5-year price growth 33% a year",
     "Price below 200-day average",
     "-21% from 52-week high"
    ],
@@ -1440,8 +1464,8 @@
     "Earnings growth +32%",
     "Revenue growth +21%",
     "Debt-to-equity 73%",
-    "P/E 62",
-    "5-year price growth 16% a year",
+    "P/E 61",
+    "5-year price growth 15% a year",
     "0% from 52-week high"
    ],
    "missing": []
@@ -1459,7 +1483,7 @@
     "Earnings growth +55%",
     "Revenue growth +26%",
     "Debt-to-equity 42%",
-    "P/E 6",
+    "P/E 5",
     "5-year price growth 17% a year",
     "Price below 200-day average",
     "-25% from 52-week high"
@@ -1499,7 +1523,7 @@
     "Revenue growth +24%",
     "Debt-to-equity 63%",
     "P/E 30",
-    "5-year price growth 22% a year",
+    "5-year price growth 21% a year",
     "-6% from 52-week high"
    ],
    "missing": []
@@ -1518,7 +1542,7 @@
     "Revenue growth +2%",
     "Debt-to-equity 8%",
     "P/E 21",
-    "5-year price growth 9% a year",
+    "5-year price growth 8% a year",
     "-13% from 52-week high"
    ],
    "missing": []
@@ -1537,7 +1561,7 @@
     "Revenue growth +81%",
     "Bank/finance firm: debt ratio not scored",
     "P/E 19",
-    "5-year price growth 6% a year",
+    "5-year price growth 5% a year",
     "-11% from 52-week high"
    ],
    "missing": []
@@ -1563,6 +1587,25 @@
    "missing": []
   },
   {
+   "symbol": "ITC",
+   "name": "ITC LTD",
+   "sector": "Consumer Defensive",
+   "price": 305.0,
+   "score": 75,
+   "signal": "ACCUMULATE",
+   "reasons": [
+    "Return on equity 27%",
+    "Profit margin 24%",
+    "Earnings growth -19%",
+    "Revenue growth +4%",
+    "Debt-to-equity 1%",
+    "P/E 20",
+    "5-year price growth 13% a year",
+    "-21% from 52-week high"
+   ],
+   "missing": []
+  },
+  {
    "symbol": "KOTAKBANK",
    "name": "KOTAK MAHINDRA BANK LTD",
    "sector": "Financial Services",
@@ -1576,7 +1619,7 @@
     "Revenue growth +21%",
     "Bank/finance firm: debt ratio not scored",
     "P/E 24",
-    "5-year price growth 8% a year",
+    "5-year price growth 9% a year",
     "-2% from 52-week high"
    ],
    "missing": []
@@ -1602,25 +1645,6 @@
    "missing": []
   },
   {
-   "symbol": "ITC",
-   "name": "ITC LTD",
-   "sector": "Consumer Defensive",
-   "price": 305.0,
-   "score": 71,
-   "signal": "ACCUMULATE",
-   "reasons": [
-    "Return on equity 27%",
-    "Profit margin 24%",
-    "Earnings growth -19%",
-    "Revenue growth +4%",
-    "Debt-to-equity 1%",
-    "P/E 20",
-    "5-year price growth 13% a year",
-    "-21% from 52-week high"
-   ],
-   "missing": []
-  },
-  {
    "symbol": "TITAN",
    "name": "TITAN COMPANY LIMITED",
    "sector": "Consumer Cyclical",
@@ -1633,7 +1657,7 @@
     "Earnings growth +114%",
     "Revenue growth +10%",
     "Debt-to-equity 219%",
-    "P/E 59",
+    "P/E 60",
     "5-year price growth 16% a year",
     "-10% from 52-week high"
    ],
@@ -1671,7 +1695,7 @@
     "Earnings growth +36%",
     "Revenue growth +20%",
     "Debt-to-equity 8%",
-    "P/E 62",
+    "P/E 61",
     "5-year price growth 8% a year",
     "Price below 200-day average",
     "-14% from 52-week high"
@@ -1691,7 +1715,7 @@
     "Earnings growth +21%",
     "Revenue growth +19%",
     "Debt-to-equity 38%",
-    "P/E 41",
+    "P/E 40",
     "5-year price growth 12% a year",
     "-6% from 52-week high"
    ],
@@ -1713,6 +1737,25 @@
     "P/E 29",
     "5-year price growth 3% a year",
     "-12% from 52-week high"
+   ],
+   "missing": []
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "name": "HINDUSTAN UNILEVER LTD.",
+   "sector": "Consumer Defensive",
+   "price": 2177.6,
+   "score": 67,
+   "signal": "WATCH",
+   "reasons": [
+    "Return on equity 22%",
+    "Profit margin 22%",
+    "Earnings growth +4%",
+    "Revenue growth +12%",
+    "Debt-to-equity 3%",
+    "P/E 48",
+    "5-year price growth 1% a year",
+    "-10% from 52-week high"
    ],
    "missing": []
   },
@@ -1749,7 +1792,7 @@
     "Earnings growth -36%",
     "Revenue growth +12%",
     "Debt-to-equity 4%",
-    "P/E 48",
+    "P/E 45",
     "5-year price growth 24% a year",
     "0% from 52-week high"
    ],
@@ -1769,7 +1812,7 @@
     "Revenue growth +12%",
     "Debt-to-equity 97%",
     "P/E 17",
-    "5-year price growth 12% a year",
+    "5-year price growth 11% a year",
     "Price below 200-day average",
     "-25% from 52-week high"
    ],
@@ -1788,7 +1831,7 @@
     "Earnings growth -16%",
     "Revenue growth +20%",
     "Debt-to-equity 33%",
-    "P/E 81",
+    "P/E 79",
     "5-year price growth 24% a year",
     "-1% from 52-week high"
    ],
@@ -1807,7 +1850,7 @@
     "Earnings growth +8%",
     "Revenue growth +17%",
     "Debt-to-equity 21%",
-    "P/E 50",
+    "P/E 51",
     "5-year price growth -4% a year",
     "-11% from 52-week high"
    ],
@@ -1826,8 +1869,8 @@
     "Earnings growth +86%",
     "Revenue growth +78%",
     "Debt-to-equity 18%",
-    "P/E 774",
-    "5-year price growth 27% a year",
+    "P/E 757",
+    "5-year price growth 26% a year",
     "-1% from 52-week high"
    ],
    "missing": []
@@ -1846,7 +1889,7 @@
     "Revenue growth +9%",
     "Debt-to-equity 28%",
     "P/E 15",
-    "5-year price growth -9% a year",
+    "5-year price growth -10% a year",
     "-29% from 52-week high"
    ],
    "missing": []
@@ -1864,7 +1907,7 @@
     "Earnings growth +41%",
     "Revenue growth +30%",
     "Debt-to-equity 44%",
-    "P/E 21",
+    "P/E 20",
     "5-year price growth 4% a year",
     "Price below 200-day average",
     "-21% from 52-week high"
@@ -1903,8 +1946,8 @@
     "Earnings growth +16%",
     "Revenue growth +14%",
     "Debt-to-equity 11%",
-    "P/E 68",
-    "5-year price growth 11% a year",
+    "P/E 67",
+    "5-year price growth 12% a year",
     "-7% from 52-week high"
    ],
    "missing": []
@@ -1961,7 +2004,7 @@
     "Earnings growth -35%",
     "Revenue growth -1%",
     "Debt-to-equity 2%",
-    "P/E 44",
+    "P/E 41",
     "5-year price growth 13% a year",
     "0% from 52-week high"
    ],
@@ -1999,7 +2042,7 @@
     "Earnings growth -36%",
     "Revenue growth -2%",
     "Debt-to-equity 19%",
-    "P/E 41",
+    "P/E 40",
     "5-year price growth 9% a year",
     "-4% from 52-week high"
    ],
@@ -2058,8 +2101,8 @@
     "Earnings growth -60%",
     "Revenue growth +75%",
     "Debt-to-equity 114%",
-    "P/E 51",
-    "5-year price growth 9% a year",
+    "P/E 49",
+    "5-year price growth 8% a year",
     "Price below 200-day average",
     "-26% from 52-week high"
    ],
@@ -2078,7 +2121,7 @@
     "Earnings growth -54%",
     "Revenue growth +27%",
     "Bank/finance firm: debt ratio not scored",
-    "P/E 80",
+    "P/E 78",
     "3-year price growth -5% a year",
     "Price below 200-day average",
     "-31% from 52-week high"
@@ -2489,6 +2532,26 @@
     "date": "2026-11-10"
    }
   ],
+  "HINDUNILVR": [
+   {
+    "title": "Tata Consumer Products Stock And The Canada India Tariff Shift",
+    "link": "https://finance.yahoo.com/economy/policy/articles/tata-consumer-products-stock-canada-090855088.html",
+    "source": "Simply Wall St.",
+    "date": "2026-12-13"
+   },
+   {
+    "title": "3 Indian Consumer Staples Stocks With Pricing Power When Inflation Stays High",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-indian-consumer-staples-stocks-151232798.html",
+    "source": "Simply Wall St.",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "Hindustan Unilever Q2 profit rises 6% on strong demand offsets rising costs",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hindustan-unilever-q2-profit-rises-051234658.html",
+    "source": "Investing.com",
+    "date": "2026-10-28"
+   }
+  ],
   "ICICIBANK": [
    {
     "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
@@ -2640,6 +2703,12 @@
   ],
   "MARUTI": [
    {
+    "title": "Electric Vehicles Update - Australia's Charging Infrastructure Poised for Major Expansion",
+    "link": "https://finance.yahoo.com/energy/articles/electric-vehicles-australias-charging-infrastructure-103930893.html",
+    "source": "Simply Wall St.",
+    "date": "2026-12-21"
+   },
+   {
     "title": "Subros Ltd (BOM:517168) (Q2 2027) Earnings Call Highlights: Strong 36% Revenue Growth Offset by ...",
     "link": "https://finance.yahoo.com/markets/stocks/articles/subros-ltd-bom-517168-q2-190548111.html",
     "source": "GuruFocus.com",
@@ -2650,12 +2719,6 @@
     "link": "https://www.just-auto.com/news/maruti-suzuki-quarterly-profit-falls-26-8/",
     "source": "Just Auto",
     "date": "2026-10-28"
-   },
-   {
-    "title": "Precision Camshafts Ltd (BOM:539636) (Q1 2027) Earnings Call Highlights: Standalone Profit ...",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/precision-camshafts-ltd-bom-539636-010108151.html",
-    "source": "GuruFocus.com",
-    "date": "2026-09-02"
    }
   ],
   "NESTLEIND": [
@@ -2700,6 +2763,12 @@
   ],
   "ONGC": [
    {
+    "title": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+    "link": "https://finance.yahoo.com/energy/articles/repsol-reliance-ongc-target-210-171130146.html",
+    "source": "Rigzone.com",
+    "date": "2026-12-18"
+   },
+   {
     "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
     "link": "https://www.offshore-technology.com/news/reliance-ongc-repsol-venezuelan-oil/",
     "source": "Offshore Technology",
@@ -2709,12 +2778,6 @@
     "title": "India\u2019s Reliance Joins $7.5 Billion Oil Project in Venezuela",
     "link": "https://finance.yahoo.com/energy/articles/india-reliance-joins-7-5-073000786.html",
     "source": "Oilprice.com",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "Repsol, ONGC, Reliance take equal stakes in Venezuela oil venture",
-    "link": "http://www.intellinews.com/repsol-ongc-reliance-take-equal-stakes-in-venezuela-oil-venture/",
-    "source": "IntelliNews",
     "date": "2026-12-17"
    }
   ],
@@ -2740,6 +2803,12 @@
   ],
   "RELIANCE": [
    {
+    "title": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+    "link": "https://finance.yahoo.com/energy/articles/repsol-reliance-ongc-target-210-171130146.html",
+    "source": "Rigzone.com",
+    "date": "2026-12-18"
+   },
+   {
     "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
     "link": "https://www.offshore-technology.com/news/reliance-ongc-repsol-venezuelan-oil/",
     "source": "Offshore Technology",
@@ -2750,12 +2819,6 @@
     "link": "https://finance.yahoo.com/energy/articles/reliance-joins-repsol-deal-boost-062500163.html",
     "source": "Oilprice.com",
     "date": "2026-12-17"
-   },
-   {
-    "title": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak",
-    "link": "https://finance.yahoo.com/energy/articles/reliance-industries-stock-2-oil-051140255.html",
-    "source": "Simply Wall St.",
-    "date": "2026-12-15"
    }
   ],
   "SBILIFE": [
@@ -2780,6 +2843,12 @@
   ],
   "SBIN": [
    {
+    "title": "Indian government to table bank governance reforms",
+    "link": "https://www.retailbankerinternational.com/news/india-bank-governance-reforms/",
+    "source": "Retail Banker International",
+    "date": "2026-12-21"
+   },
+   {
     "title": "India plans to widen foreign investment access to public sector banks \u2013 report",
     "link": "https://www.investmentmonitor.ai/news/india-psb-widen-foreign-investment/",
     "source": "Investment Monitor",
@@ -2790,12 +2859,6 @@
     "link": "https://unchainedcrypto.com/south-koreas-k-bank-taps-japans-sbi-for-yen-stablecoin-transfer-tests/",
     "source": "Unchained",
     "date": "2026-12-14"
-   },
-   {
-    "title": "What SBI Card Holders Got Wrong Before The Slide",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sbi-card-holders-got-wrong-070908260.html",
-    "source": "Simply Wall St.",
-    "date": "2026-12-12"
    }
   ],
   "SHRIRAMFIN": [
@@ -2900,22 +2963,22 @@
   ],
   "TECHM": [
    {
+    "title": "3 Indian IT Stocks Where AI Could Lift Profit Margins",
+    "link": "https://finance.yahoo.com/technology/ai/articles/3-indian-stocks-where-ai-090935602.html",
+    "source": "Simply Wall St.",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Hewlett Packard Enterprise (HPE) Ties New AI Partnership To Factory And Telecom Use",
+    "link": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-ties-090914645.html",
+    "source": "Simply Wall St.",
+    "date": "2026-12-19"
+   },
+   {
     "title": "Hewlett Packard Enterprise (HPE) Targets Agentic AI Rollouts Beyond Pilot Projects",
     "link": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-targets-021551111.html",
     "source": "Simply Wall St.",
     "date": "2026-12-11"
-   },
-   {
-    "title": "Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/missed-tech-mahindras-run-heres-181000448.html",
-    "source": "Simply Wall St.",
-    "date": "2026-11-25"
-   },
-   {
-    "title": "Missed Out On Tech Mahindra's Run? Here's The Bet Holders Made",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/missed-tech-mahindras-run-heres-180808723.html",
-    "source": "Simply Wall St.",
-    "date": "2026-11-08"
    }
   ],
   "TITAN": [
