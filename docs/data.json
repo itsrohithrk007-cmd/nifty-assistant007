@@ -1,6 +1,6 @@
 {
  "as_of": "31 Dec 2026",
- "generated": "31 Dec 2026 18:13 UTC",
+ "generated": "01 Jan 2027 18:33 UTC",
  "short": [
   {
    "symbol": "TRENT",
@@ -19,11 +19,11 @@
     "RSI 65 (healthy)"
    ],
    "history": {
-    "signals": 312,
-    "hit_rate": 0.7564102564102564,
-    "avg_return": 0.14951404815413108,
-    "base_hit_rate": 0.6036217303822937,
-    "base_avg_return": 0.05189130590497361
+    "signals": 311,
+    "hit_rate": 0.7588424437299035,
+    "avg_return": 0.150128105056811,
+    "base_hit_rate": 0.6042296072507553,
+    "base_avg_return": 0.05198531410779236
    }
   },
   {
@@ -43,11 +43,11 @@
     "RSI 51 (healthy)"
    ],
    "history": {
-    "signals": 434,
-    "hit_rate": 0.6105990783410138,
-    "avg_return": 0.016500079900212544,
-    "base_hit_rate": 0.6167002012072434,
-    "base_avg_return": 0.027474910203155727
+    "signals": 433,
+    "hit_rate": 0.6096997690531177,
+    "avg_return": 0.016528830447337047,
+    "base_hit_rate": 0.6163141993957704,
+    "base_avg_return": 0.02749849983971931
    }
   },
   {
@@ -69,9 +69,9 @@
    "history": {
     "signals": 259,
     "hit_rate": 0.41312741312741313,
-    "avg_return": 0.007886055406963726,
-    "base_hit_rate": 0.5140845070422535,
-    "base_avg_return": 0.014864955981076308
+    "avg_return": 0.007886055667964737,
+    "base_hit_rate": 0.5146022155085599,
+    "base_avg_return": 0.014906377980783928
    }
   },
   {
@@ -91,11 +91,11 @@
     "RSI 63 (healthy)"
    ],
    "history": {
-    "signals": 324,
-    "hit_rate": 0.558641975308642,
-    "avg_return": 0.029312750722623022,
-    "base_hit_rate": 0.60261569416499,
-    "base_avg_return": 0.03288167531876966
+    "signals": 323,
+    "hit_rate": 0.5572755417956656,
+    "avg_return": 0.029323761549396345,
+    "base_hit_rate": 0.6022155085599195,
+    "base_avg_return": 0.032888850979725985
    }
   },
   {
@@ -115,11 +115,11 @@
     "RSI 64 (healthy)"
    ],
    "history": {
-    "signals": 463,
-    "hit_rate": 0.6155507559395248,
-    "avg_return": 0.027481197700627385,
-    "base_hit_rate": 0.676056338028169,
-    "base_avg_return": 0.04175027158826768
+    "signals": 462,
+    "hit_rate": 0.6168831168831169,
+    "avg_return": 0.02776471129160192,
+    "base_hit_rate": 0.676737160120846,
+    "base_avg_return": 0.04189654754874756
    }
   },
   {
@@ -141,9 +141,9 @@
    "history": {
     "signals": 337,
     "hit_rate": 0.5192878338278932,
-    "avg_return": -0.0059884197908278355,
-    "base_hit_rate": 0.5573440643863179,
-    "base_avg_return": 0.007936473290289181
+    "avg_return": -0.005988422337885882,
+    "base_hit_rate": 0.5568982880161127,
+    "base_avg_return": 0.007827133302672021
    }
   },
   {
@@ -163,11 +163,11 @@
     "RSI 52 (healthy)"
    ],
    "history": {
-    "signals": 403,
-    "hit_rate": 0.4987593052109181,
-    "avg_return": -0.0022554562952108834,
-    "base_hit_rate": 0.5835010060362174,
-    "base_avg_return": 0.022003193999495733
+    "signals": 402,
+    "hit_rate": 0.4975124378109453,
+    "avg_return": -0.002581701423251557,
+    "base_hit_rate": 0.5830815709969789,
+    "base_avg_return": 0.02189554617817179
    }
   },
   {
@@ -189,9 +189,9 @@
    "history": {
     "signals": 429,
     "hit_rate": 0.6317016317016317,
-    "avg_return": 0.04458651548182909,
-    "base_hit_rate": 0.6670020120724346,
-    "base_avg_return": 0.04966860992115402
+    "avg_return": 0.04458651332012498,
+    "base_hit_rate": 0.6666666666666666,
+    "base_avg_return": 0.04970598061248578
    }
   },
   {
@@ -211,11 +211,11 @@
     "RSI 53 (healthy)"
    ],
    "history": {
-    "signals": 320,
-    "hit_rate": 0.4375,
-    "avg_return": 0.01534785155146807,
-    "base_hit_rate": 0.5422535211267606,
-    "base_avg_return": 0.016725181707168853
+    "signals": 319,
+    "hit_rate": 0.438871473354232,
+    "avg_return": 0.015420231937502075,
+    "base_hit_rate": 0.5427995971802618,
+    "base_avg_return": 0.0167498195266386
    }
   },
   {
@@ -235,11 +235,11 @@
     "RSI 56 (healthy)"
    ],
    "history": {
-    "signals": 259,
-    "hit_rate": 0.4980694980694981,
-    "avg_return": -0.005271177278362197,
-    "base_hit_rate": 0.5724346076458753,
-    "base_avg_return": 0.024949173428136802
+    "signals": 258,
+    "hit_rate": 0.5,
+    "avg_return": -0.004819286327387868,
+    "base_hit_rate": 0.5730110775427996,
+    "base_avg_return": 0.025097016277685645
    }
   },
   {
@@ -259,11 +259,11 @@
     "RSI 52 (healthy)"
    ],
    "history": {
-    "signals": 502,
-    "hit_rate": 0.6235059760956175,
-    "avg_return": 0.029060160863711142,
-    "base_hit_rate": 0.6619718309859155,
-    "base_avg_return": 0.03465752039784919
+    "signals": 501,
+    "hit_rate": 0.6227544910179641,
+    "avg_return": 0.028864333156874422,
+    "base_hit_rate": 0.6616314199395771,
+    "base_avg_return": 0.034564356662934684
    }
   },
   {
@@ -285,9 +285,9 @@
    "history": {
     "signals": 237,
     "hit_rate": 0.45569620253164556,
-    "avg_return": -0.01579463947283722,
-    "base_hit_rate": 0.5110663983903421,
-    "base_avg_return": -0.0014867991287891642
+    "avg_return": -0.015794641763548174,
+    "base_hit_rate": 0.5105740181268882,
+    "base_avg_return": -0.001523779891064737
    }
   },
   {
@@ -309,9 +309,9 @@
    "history": {
     "signals": 346,
     "hit_rate": 0.49421965317919075,
-    "avg_return": 0.0038101683222825852,
-    "base_hit_rate": 0.6056338028169014,
-    "base_avg_return": 0.03392597618194091
+    "avg_return": 0.0038101670360094777,
+    "base_hit_rate": 0.6052366565961732,
+    "base_avg_return": 0.033957979660386176
    }
   },
   {
@@ -334,8 +334,8 @@
     "signals": 401,
     "hit_rate": 0.57356608478803,
     "avg_return": 0.038455831693099025,
-    "base_hit_rate": 0.6348088531187123,
-    "base_avg_return": 0.05385968825575351
+    "base_hit_rate": 0.6344410876132931,
+    "base_avg_return": 0.053783016268770946
    }
   },
   {
@@ -357,9 +357,9 @@
    "history": {
     "signals": 378,
     "hit_rate": 0.5634920634920635,
-    "avg_return": 0.0073322415449481836,
-    "base_hit_rate": 0.6126760563380281,
-    "base_avg_return": 0.025705168699631402
+    "avg_return": 0.007332243084213478,
+    "base_hit_rate": 0.6122860020140987,
+    "base_avg_return": 0.02570833962254943
    }
   },
   {
@@ -379,11 +379,11 @@
     "RSI 47"
    ],
    "history": {
-    "signals": 464,
-    "hit_rate": 0.584051724137931,
-    "avg_return": 0.02612187521322541,
-    "base_hit_rate": 0.6247484909456741,
-    "base_avg_return": 0.032728960674300006
+    "signals": 463,
+    "hit_rate": 0.5831533477321814,
+    "avg_return": 0.02603052259879501,
+    "base_hit_rate": 0.6243705941591138,
+    "base_avg_return": 0.03269301947821787
    }
   },
   {
@@ -403,11 +403,11 @@
     "RSI 51 (healthy)"
    ],
    "history": {
-    "signals": 497,
-    "hit_rate": 0.6861167002012073,
-    "avg_return": 0.02420608103738312,
-    "base_hit_rate": 0.6619718309859155,
-    "base_avg_return": 0.02779620039966702
+    "signals": 496,
+    "hit_rate": 0.6854838709677419,
+    "avg_return": 0.0242024220956723,
+    "base_hit_rate": 0.6616314199395771,
+    "base_avg_return": 0.027797987044355415
    }
   },
   {
@@ -427,11 +427,11 @@
     "RSI 48"
    ],
    "history": {
-    "signals": 231,
-    "hit_rate": 0.46320346320346323,
-    "avg_return": 0.017109008024482827,
-    "base_hit_rate": 0.43259557344064387,
-    "base_avg_return": 0.005306122299484163
+    "signals": 230,
+    "hit_rate": 0.4652173913043478,
+    "avg_return": 0.01736429430135438,
+    "base_hit_rate": 0.43303121852970794,
+    "base_avg_return": 0.005353367948951688
    }
   },
   {
@@ -453,9 +453,9 @@
    "history": {
     "signals": 477,
     "hit_rate": 0.5513626834381551,
-    "avg_return": 0.011562046465566944,
-    "base_hit_rate": 0.6488933601609658,
-    "base_avg_return": 0.0330997724760849
+    "avg_return": 0.011562051523356664,
+    "base_hit_rate": 0.648539778449144,
+    "base_avg_return": 0.03302973385957758
    }
   },
   {
@@ -477,9 +477,9 @@
    "history": {
     "signals": 473,
     "hit_rate": 0.7526427061310782,
-    "avg_return": 0.06490920623005202,
-    "base_hit_rate": 0.6961770623742455,
-    "base_avg_return": 0.05530826283958014
+    "avg_return": 0.06490920565504851,
+    "base_hit_rate": 0.6968781470292045,
+    "base_avg_return": 0.0553860008877976
    }
   },
   {
@@ -502,8 +502,8 @@
     "signals": 497,
     "hit_rate": 0.7826961770623743,
     "avg_return": 0.11494974338723266,
-    "base_hit_rate": 0.704225352112676,
-    "base_avg_return": 0.09016348879083601
+    "base_hit_rate": 0.7039274924471299,
+    "base_avg_return": 0.09025346647516784
    }
   },
   {
@@ -525,9 +525,9 @@
    "history": {
     "signals": 418,
     "hit_rate": 0.777511961722488,
-    "avg_return": 0.0651811856299619,
-    "base_hit_rate": 0.5875251509054326,
-    "base_avg_return": 0.03137202111698109
+    "avg_return": 0.0651811877282434,
+    "base_hit_rate": 0.5871097683786506,
+    "base_avg_return": 0.03138640265575644
    }
   },
   {
@@ -547,11 +547,11 @@
     "RSI 59 (healthy)"
    ],
    "history": {
-    "signals": 448,
-    "hit_rate": 0.5959821428571429,
-    "avg_return": 0.041621353288816776,
-    "base_hit_rate": 0.6207243460764588,
-    "base_avg_return": 0.04365047397507454
+    "signals": 447,
+    "hit_rate": 0.5950782997762863,
+    "avg_return": 0.04157410391574781,
+    "base_hit_rate": 0.6203423967774421,
+    "base_avg_return": 0.04363124804448484
    }
   },
   {
@@ -573,9 +573,9 @@
    "history": {
     "signals": 189,
     "hit_rate": 0.291005291005291,
-    "avg_return": -0.03223314030263846,
-    "base_hit_rate": 0.4426559356136821,
-    "base_avg_return": -0.0027296156338400064
+    "avg_return": -0.0322331301612921,
+    "base_hit_rate": 0.4420946626384693,
+    "base_avg_return": -0.0027645745658308827
    }
   },
   {
@@ -595,11 +595,11 @@
     "RSI 45"
    ],
    "history": {
-    "signals": 372,
-    "hit_rate": 0.5913978494623656,
-    "avg_return": 0.0784928484112948,
-    "base_hit_rate": 0.5975855130784709,
-    "base_avg_return": 0.06888155045161173
+    "signals": 371,
+    "hit_rate": 0.5929919137466307,
+    "avg_return": 0.0789240449055218,
+    "base_hit_rate": 0.5981873111782477,
+    "base_avg_return": 0.0690329736216406
    }
   },
   {
@@ -619,11 +619,11 @@
     "RSI 48"
    ],
    "history": {
-    "signals": 383,
-    "hit_rate": 0.6657963446475196,
-    "avg_return": 0.024872335335197882,
-    "base_hit_rate": 0.6428571428571429,
-    "base_avg_return": 0.029000915813438173
+    "signals": 382,
+    "hit_rate": 0.6675392670157068,
+    "avg_return": 0.025078610400513828,
+    "base_hit_rate": 0.6435045317220544,
+    "base_avg_return": 0.029084424419001168
    }
   },
   {
@@ -646,8 +646,8 @@
     "signals": 222,
     "hit_rate": 0.3063063063063063,
     "avg_return": -0.03628386539091783,
-    "base_hit_rate": 0.4798792756539235,
-    "base_avg_return": 0.007631747495570408
+    "base_hit_rate": 0.47935548841893255,
+    "base_avg_return": 0.0075678223389406135
    }
   },
   {
@@ -669,9 +669,9 @@
    "history": {
     "signals": 428,
     "hit_rate": 0.572429906542056,
-    "avg_return": 0.026430985297711547,
-    "base_hit_rate": 0.6368209255533199,
-    "base_avg_return": 0.04378428586668573
+    "avg_return": 0.026430986160510025,
+    "base_hit_rate": 0.6364551863041289,
+    "base_avg_return": 0.04378220444951073
    }
   },
   {
@@ -691,11 +691,11 @@
     "RSI 47"
    ],
    "history": {
-    "signals": 291,
-    "hit_rate": 0.35738831615120276,
-    "avg_return": -0.021524017405166334,
-    "base_hit_rate": 0.5362173038229376,
-    "base_avg_return": 0.008517269968522008
+    "signals": 290,
+    "hit_rate": 0.3586206896551724,
+    "avg_return": -0.021310698446424515,
+    "base_hit_rate": 0.5367573011077543,
+    "base_avg_return": 0.00860982167597508
    }
   },
   {
@@ -717,9 +717,9 @@
    "history": {
     "signals": 261,
     "hit_rate": 0.5019157088122606,
-    "avg_return": -0.022277471554773165,
-    "base_hit_rate": 0.5422535211267606,
-    "base_avg_return": 0.0075720396833771735
+    "avg_return": -0.02227747185735857,
+    "base_hit_rate": 0.5417925478348439,
+    "base_avg_return": 0.007558548319977797
    }
   },
   {
@@ -739,11 +739,11 @@
     "RSI 41"
    ],
    "history": {
-    "signals": 290,
-    "hit_rate": 0.4379310344827586,
-    "avg_return": -0.0022345521395721584,
-    "base_hit_rate": 0.5895372233400402,
-    "base_avg_return": 0.023067900425536768
+    "signals": 289,
+    "hit_rate": 0.4359861591695502,
+    "avg_return": -0.0022888268396627862,
+    "base_hit_rate": 0.5891238670694864,
+    "base_avg_return": 0.023077584377161234
    }
   },
   {
@@ -765,9 +765,9 @@
    "history": {
     "signals": 363,
     "hit_rate": 0.5206611570247934,
-    "avg_return": 0.008176326945159655,
-    "base_hit_rate": 0.56841046277666,
-    "base_avg_return": 0.02097450448186126
+    "avg_return": 0.008176325897734472,
+    "base_hit_rate": 0.56797583081571,
+    "base_avg_return": 0.020953944321952814
    }
   },
   {
@@ -787,11 +787,11 @@
     "RSI 40"
    ],
    "history": {
-    "signals": 524,
-    "hit_rate": 0.7576335877862596,
-    "avg_return": 0.052614628293264826,
-    "base_hit_rate": 0.710261569416499,
-    "base_avg_return": 0.04293249157865556
+    "signals": 523,
+    "hit_rate": 0.7571701720841301,
+    "avg_return": 0.05266434757485386,
+    "base_hit_rate": 0.7099697885196374,
+    "base_avg_return": 0.04294892754171983
    }
   },
   {
@@ -813,9 +813,9 @@
    "history": {
     "signals": 416,
     "hit_rate": 0.5769230769230769,
-    "avg_return": 0.019312683060012548,
-    "base_hit_rate": 0.613682092555332,
-    "base_avg_return": 0.02845491754185943
+    "avg_return": 0.01931268128733339,
+    "base_hit_rate": 0.6132930513595166,
+    "base_avg_return": 0.028379964493853046
    }
   },
   {
@@ -837,9 +837,9 @@
    "history": {
     "signals": 511,
     "hit_rate": 0.5048923679060665,
-    "avg_return": 0.004863415576709655,
-    "base_hit_rate": 0.6468812877263581,
-    "base_avg_return": 0.029524950461435412
+    "avg_return": 0.00486341589804005,
+    "base_hit_rate": 0.6465256797583081,
+    "base_avg_return": 0.02937087020575107
    }
   },
   {
@@ -861,9 +861,9 @@
    "history": {
     "signals": 247,
     "hit_rate": 0.4008097165991903,
-    "avg_return": -0.044046788859641535,
-    "base_hit_rate": 0.4959758551307847,
-    "base_avg_return": -0.0015030324019833247
+    "avg_return": -0.04404679270594522,
+    "base_hit_rate": 0.4954682779456193,
+    "base_avg_return": -0.0015214193884947166
    }
   },
   {
@@ -885,9 +885,9 @@
    "history": {
     "signals": 405,
     "hit_rate": 0.4444444444444444,
-    "avg_return": -0.006825604071450151,
-    "base_hit_rate": 0.5744466800804829,
-    "base_avg_return": 0.014973125883747261
+    "avg_return": -0.006825601392864902,
+    "base_hit_rate": 0.5740181268882175,
+    "base_avg_return": 0.01496942970920866
    }
   },
   {
@@ -909,9 +909,9 @@
    "history": {
     "signals": 198,
     "hit_rate": 0.2727272727272727,
-    "avg_return": -0.0473361852389351,
-    "base_hit_rate": 0.5140845070422535,
-    "base_avg_return": -0.001589947598586567
+    "avg_return": -0.047336190143669264,
+    "base_hit_rate": 0.5146022155085599,
+    "base_avg_return": -0.0015701249658130068
    }
   },
   {
@@ -931,11 +931,11 @@
     "RSI 47"
    ],
    "history": {
-    "signals": 470,
-    "hit_rate": 0.6893617021276596,
-    "avg_return": 0.0494813378542373,
-    "base_hit_rate": 0.6488933601609658,
-    "base_avg_return": 0.03735989169952542
+    "signals": 469,
+    "hit_rate": 0.6886993603411514,
+    "avg_return": 0.049574069398902715,
+    "base_hit_rate": 0.648539778449144,
+    "base_avg_return": 0.03739148327775091
    }
   },
   {
@@ -957,9 +957,9 @@
    "history": {
     "signals": 436,
     "hit_rate": 0.6857798165137615,
-    "avg_return": 0.05075095453046759,
-    "base_hit_rate": 0.6066398390342053,
-    "base_avg_return": 0.03552672641262147
+    "avg_return": 0.05075095286227392,
+    "base_hit_rate": 0.6062437059415912,
+    "base_avg_return": 0.03539874292291263
    }
   },
   {
@@ -981,9 +981,9 @@
    "history": {
     "signals": 413,
     "hit_rate": 0.6416464891041163,
-    "avg_return": 0.03024932928208546,
-    "base_hit_rate": 0.647887323943662,
-    "base_avg_return": 0.03842888982438678
+    "avg_return": 0.030249328078891812,
+    "base_hit_rate": 0.6475327291037261,
+    "base_avg_return": 0.03830972842095976
    }
   },
   {
@@ -1005,9 +1005,9 @@
    "history": {
     "signals": 324,
     "hit_rate": 0.49074074074074076,
-    "avg_return": 0.0026993220325058154,
-    "base_hit_rate": 0.6006036217303823,
-    "base_avg_return": 0.02315750483321811
+    "avg_return": 0.0026993281237492526,
+    "base_hit_rate": 0.6012084592145015,
+    "base_avg_return": 0.02322211504382684
    }
   },
   {
@@ -1029,9 +1029,9 @@
    "history": {
     "signals": 252,
     "hit_rate": 0.3412698412698413,
-    "avg_return": -0.013489209553459896,
-    "base_hit_rate": 0.4688128772635815,
-    "base_avg_return": 0.007517343637208016
+    "avg_return": -0.013489209759124161,
+    "base_hit_rate": 0.46827794561933533,
+    "base_avg_return": 0.007491125494823836
    }
   },
   {
@@ -1053,9 +1053,9 @@
    "history": {
     "signals": 381,
     "hit_rate": 0.5354330708661418,
-    "avg_return": -0.008835150465364735,
-    "base_hit_rate": 0.5915492957746479,
-    "base_avg_return": 0.01933884056023461
+    "avg_return": -0.00883514994391841,
+    "base_hit_rate": 0.5911379657603223,
+    "base_avg_return": 0.019348928658907884
    }
   },
   {
@@ -1075,11 +1075,11 @@
     "RSI 49"
    ],
    "history": {
-    "signals": 438,
-    "hit_rate": 0.6004566210045662,
-    "avg_return": 0.04813963582744263,
-    "base_hit_rate": 0.607645875251509,
-    "base_avg_return": 0.03993910557205754
+    "signals": 437,
+    "hit_rate": 0.6018306636155606,
+    "avg_return": 0.048275337453261055,
+    "base_hit_rate": 0.608257804632427,
+    "base_avg_return": 0.03999056581542802
    }
   },
   {
@@ -1101,9 +1101,9 @@
    "history": {
     "signals": 76,
     "hit_rate": 0.17105263157894737,
-    "avg_return": -0.043207465573471604,
+    "avg_return": -0.04320746764093636,
     "base_hit_rate": 0.31918505942275044,
-    "base_avg_return": -0.023949749452102227
+    "base_avg_return": -0.023949749842411664
    }
   },
   {
@@ -1123,11 +1123,11 @@
     "RSI 20"
    ],
    "history": {
-    "signals": 276,
-    "hit_rate": 0.40942028985507245,
-    "avg_return": -0.035961920123311446,
-    "base_hit_rate": 0.4708249496981891,
-    "base_avg_return": 0.0032560071184440957
+    "signals": 275,
+    "hit_rate": 0.4072727272727273,
+    "avg_return": -0.03668286191929044,
+    "base_hit_rate": 0.4702920443101712,
+    "base_avg_return": 0.0030958442234199895
    }
   },
   {
@@ -1149,9 +1149,9 @@
    "history": {
     "signals": 466,
     "hit_rate": 0.5965665236051502,
-    "avg_return": 0.04711142423108233,
-    "base_hit_rate": 0.6519114688128773,
-    "base_avg_return": 0.06673355635684045
+    "avg_return": 0.047111418812597554,
+    "base_hit_rate": 0.6515609264853978,
+    "base_avg_return": 0.06667353293615622
    }
   },
   {
@@ -1173,9 +1173,9 @@
    "history": {
     "signals": 440,
     "hit_rate": 0.65,
-    "avg_return": 0.02403016898379813,
-    "base_hit_rate": 0.613682092555332,
-    "base_avg_return": 0.02755497465919208
+    "avg_return": 0.024030172389484704,
+    "base_hit_rate": 0.6132930513595166,
+    "base_avg_return": 0.027497888329276524
    }
   }
  ],
@@ -1194,7 +1194,7 @@
     "Revenue growth +64%",
     "Debt-to-equity 12%",
     "P/E 7",
-    "5-year price growth 31% a year",
+    "5-year price growth 30% a year",
     "Price below 200-day average",
     "-15% from 52-week high"
    ],
@@ -1252,7 +1252,7 @@
     "Revenue growth +21%",
     "Bank/finance firm: debt ratio not scored",
     "P/E 15",
-    "5-year price growth 16% a year",
+    "5-year price growth 15% a year",
     "-4% from 52-week high"
    ],
    "missing": []
@@ -1271,7 +1271,7 @@
     "Revenue growth +16%",
     "Bank/finance firm: debt ratio not scored",
     "P/E 20",
-    "5-year price growth 18% a year",
+    "5-year price growth 17% a year",
     "-4% from 52-week high"
    ],
    "missing": []
@@ -1308,8 +1308,8 @@
     "Earnings growth +15%",
     "Revenue growth +20%",
     "Debt-to-equity 2%",
-    "P/E 39",
-    "5-year price growth 28% a year",
+    "P/E 41",
+    "5-year price growth 27% a year",
     "0% from 52-week high"
    ],
    "missing": []
@@ -1328,7 +1328,7 @@
     "Revenue growth +26%",
     "Debt-to-equity 133%",
     "P/E 20",
-    "5-year price growth 34% a year",
+    "5-year price growth 35% a year",
     "-8% from 52-week high"
    ],
    "missing": []
@@ -1347,7 +1347,7 @@
     "Revenue growth +8%",
     "Bank/finance firm: debt ratio not scored",
     "P/E 11",
-    "5-year price growth 21% a year",
+    "5-year price growth 20% a year",
     "-10% from 52-week high"
    ],
    "missing": []
@@ -1366,7 +1366,7 @@
     "Revenue growth +27%",
     "Bank/finance firm: debt ratio not scored",
     "P/E 32",
-    "5-year price growth 10% a year",
+    "5-year price growth 9% a year",
     "-5% from 52-week high"
    ],
    "missing": []
@@ -1403,7 +1403,7 @@
     "Earnings growth +23%",
     "Revenue growth +22%",
     "Debt-to-equity 29%",
-    "P/E 96",
+    "P/E 97",
     "5-year price growth 26% a year",
     "-21% from 52-week high"
    ],
@@ -1423,7 +1423,7 @@
     "Revenue growth +38%",
     "Bank/finance firm: debt ratio not scored",
     "P/E 14",
-    "5-year price growth 31% a year",
+    "5-year price growth 30% a year",
     "Price below 200-day average",
     "-26% from 52-week high"
    ],
@@ -1482,7 +1482,7 @@
     "Revenue growth +26%",
     "Debt-to-equity 42%",
     "P/E 6",
-    "5-year price growth 16% a year",
+    "5-year price growth 15% a year",
     "Price below 200-day average",
     "-25% from 52-week high"
    ],
@@ -1501,7 +1501,7 @@
     "Earnings growth +9%",
     "Revenue growth +24%",
     "Debt-to-equity 63%",
-    "P/E 31",
+    "P/E 30",
     "5-year price growth 21% a year",
     "-4% from 52-week high"
    ],
@@ -1539,7 +1539,7 @@
     "Earnings growth +21%",
     "Revenue growth +81%",
     "Bank/finance firm: debt ratio not scored",
-    "P/E 19",
+    "P/E 18",
     "5-year price growth 4% a year",
     "-14% from 52-week high"
    ],
@@ -1559,7 +1559,7 @@
     "Revenue growth +4%",
     "Debt-to-equity 1%",
     "P/E 20",
-    "5-year price growth 12% a year",
+    "5-year price growth 11% a year",
     "-24% from 52-week high"
    ],
    "missing": []
@@ -1674,8 +1674,8 @@
     "Earnings growth +36%",
     "Revenue growth +20%",
     "Debt-to-equity 8%",
-    "P/E 61",
-    "5-year price growth 6% a year",
+    "P/E 62",
+    "5-year price growth 7% a year",
     "Price below 200-day average",
     "-17% from 52-week high"
    ],
@@ -1695,7 +1695,7 @@
     "Revenue growth +19%",
     "Debt-to-equity 38%",
     "P/E 39",
-    "5-year price growth 10% a year",
+    "5-year price growth 9% a year",
     "-10% from 52-week high"
    ],
    "missing": []
@@ -1752,7 +1752,7 @@
     "Earnings growth -36%",
     "Revenue growth +12%",
     "Debt-to-equity 4%",
-    "P/E 47",
+    "P/E 48",
     "5-year price growth 22% a year",
     "-3% from 52-week high"
    ],
@@ -1791,8 +1791,8 @@
     "Earnings growth -16%",
     "Revenue growth +20%",
     "Debt-to-equity 33%",
-    "P/E 79",
-    "5-year price growth 20% a year",
+    "P/E 78",
+    "5-year price growth 21% a year",
     "-3% from 52-week high"
    ],
    "missing": []
@@ -1829,8 +1829,8 @@
     "Earnings growth +23%",
     "Revenue growth +17%",
     "Bank/finance firm: debt ratio not scored",
-    "P/E 28",
-    "5-year price growth 2% a year",
+    "P/E 27",
+    "5-year price growth 1% a year",
     "Price below 200-day average",
     "-13% from 52-week high"
    ],
@@ -1849,8 +1849,8 @@
     "Earnings growth +86%",
     "Revenue growth +78%",
     "Debt-to-equity 18%",
-    "P/E 787",
-    "5-year price growth 25% a year",
+    "P/E 789",
+    "5-year price growth 24% a year",
     "0% from 52-week high"
    ],
    "missing": []
@@ -1868,7 +1868,7 @@
     "Earnings growth +4%",
     "Revenue growth +9%",
     "Debt-to-equity 28%",
-    "P/E 15",
+    "P/E 14",
     "5-year price growth -11% a year",
     "-29% from 52-week high"
    ],
@@ -1888,7 +1888,7 @@
     "Revenue growth +30%",
     "Debt-to-equity 44%",
     "P/E 20",
-    "5-year price growth 3% a year",
+    "5-year price growth 2% a year",
     "Price below 200-day average",
     "-22% from 52-week high"
    ],
@@ -1908,7 +1908,7 @@
     "Revenue growth +17%",
     "Debt-to-equity 21%",
     "P/E 49",
-    "5-year price growth -5% a year",
+    "5-year price growth -6% a year",
     "Price below 200-day average",
     "-14% from 52-week high"
    ],
@@ -1948,7 +1948,7 @@
     "Revenue growth +26%",
     "Debt-to-equity 0%",
     "P/E 30",
-    "5-year price growth 13% a year",
+    "5-year price growth 12% a year",
     "Price below 200-day average",
     "-25% from 52-week high"
    ],
@@ -1987,7 +1987,7 @@
     "Earnings growth -35%",
     "Revenue growth -1%",
     "Debt-to-equity 2%",
-    "P/E 42",
+    "P/E 41",
     "5-year price growth 11% a year",
     "-5% from 52-week high"
    ],
@@ -2025,7 +2025,7 @@
     "Earnings growth +11%",
     "Revenue growth +6%",
     "Bank/finance firm: debt ratio not scored",
-    "P/E 65",
+    "P/E 63",
     "5-year price growth 8% a year",
     "Price below 200-day average",
     "-18% from 52-week high"
@@ -2045,7 +2045,7 @@
     "Revenue growth +26%",
     "Debt-to-equity 144%",
     "P/E 43",
-    "5-year price growth 15% a year",
+    "5-year price growth 14% a year",
     "-8% from 52-week high"
    ],
    "missing": [
@@ -2104,7 +2104,7 @@
     "Earnings growth -54%",
     "Revenue growth +27%",
     "Bank/finance firm: debt ratio not scored",
-    "P/E 76",
+    "P/E 77",
     "3-year price growth -6% a year",
     "Price below 200-day average",
     "-34% from 52-week high"
@@ -2618,12 +2618,6 @@
   "ITC": [],
   "JIOFIN": [
    {
-    "title": "Bank of America Gets Nod for $1.9B Jio Credit Deal: What's Next?",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-gets-nod-1-123600335.html",
-    "source": "Zacks",
-    "date": "2026-12-16"
-   },
-   {
     "title": "CCI approves Bank of America Group\u2019s planned investment in Jio Credit",
     "link": "https://www.retailbankerinternational.com/news/cci-bank-of-america-group-jio-credit/",
     "source": "Retail Banker International",
@@ -2634,6 +2628,12 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stocks-move-lower-185053851.html",
     "source": "GuruFocus.com",
     "date": "2026-12-15"
+   },
+   {
+    "title": "Bank of America to buy up to 49.9% stake in Jio Credit for $1.9B",
+    "link": "https://www.bankingdive.com/news/bank-of-america-buy-up-to-49-9-stake-india-jio-credit-1-9-billion/827818/",
+    "source": "Banking Dive",
+    "date": "2026-08-13"
    }
   ],
   "JSWSTEEL": [
